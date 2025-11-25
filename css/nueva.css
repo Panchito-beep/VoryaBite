@@ -1,0 +1,598 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+/* ===================== VARIABLES ===================== */
+:root {
+  --primary-color: #c7a17a;
+  --background-color: #f9f5f0;
+  --dark-color: #151515;
+  --light-color: #fff;
+  --hover-color: #a6734d;
+}
+
+/* ===================== RESET ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  font-size: 1.6rem;
+  color: var(--dark-color);
+  background-color: var(--background-color);
+}
+
+/* ===================== CONTAINERS ===================== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* ===================== HERO / HEADER ===================== */
+.container-hero {
+  background-color: var(--background-color);
+  border-bottom: 1px solid #eee;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 1.5rem 2rem;
+}
+
+/* Logo */
+.container-logo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+}
+.container-logo h1 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: var(--dark-color);
+}
+.logo-img {
+  width: 50px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+/* Customer Support */
+.customer-support {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: flex-start;
+}
+.customer-support i {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+}
+
+/* User Links */
+.container-user-links {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+.user-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.4rem;
+  transition: color 0.3s ease;
+}
+.user-link:hover {
+  color: var(--dark-color);
+}
+.user-link i {
+  font-size: 1.6rem;
+}
+
+/* ===================== NAVBAR ===================== */
+.container-navbar {
+  background-color: var(--primary-color);
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+.menu a {
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--dark-color);
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+.menu a:hover {
+  color: var(--light-color);
+}
+
+/* ===================== SEARCH BAR ===================== */
+.search-form {
+  display: flex;
+  border-radius: 2rem;
+  overflow: hidden;
+  background-color: #fff;
+  border: 2px solid #fff;
+  height: 4rem;
+}
+.search-form input {
+  border: none;
+  outline: none;
+  padding: 0 1.5rem;
+  width: 25rem;
+  font-size: 1.4rem;
+}
+.btn-search {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: var(--primary-color);
+  border: none;
+}
+.btn-search i {
+  font-size: 1.6rem;
+  color: #fff;
+}
+
+/* ===================== ADD RECIPE BUTTON ===================== */
+.add-recipe {
+  text-align: right;
+  margin: 2rem 0;
+}
+.add-recipe button {
+  background-color: var(--primary-color);
+  color: #fff;
+  border-radius: 30px;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.add-recipe button:hover {
+  background-color: #b28b65;
+}
+
+/* ===================== FEED POSTS ===================== */
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.post {
+  background-color: var(--light-color);
+  border-radius: 1.2rem;
+  padding: 2rem;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.post h2 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+.post p {
+  font-size: 1.4rem;
+  color: #555;
+}
+.post-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+.post-buttons button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.4rem;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: var(--background-color);
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.post-buttons button:hover {
+  background-color: #eee;
+}
+.btn-like.liked i {
+  color: red;
+}
+
+/* ===================== ANIMATED TITLES ===================== */
+.section-title {
+  text-align: center;
+  margin: 4rem 0 2rem;
+}
+.animated-title {
+  font-size: 4rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--dark-color);
+  animation: fadeSlideIn 1.2s ease-out both;
+}
+.animated-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: var(--primary-color);
+  margin: 10px auto 0;
+  border-radius: 2px;
+  animation: lineExpand 1s ease-out 1.2s both;
+}
+@keyframes fadeSlideIn {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes lineExpand {
+  0% { width: 0; }
+  100% { width: 60px; }
+}
+
+/* ===================== FOOTER ===================== */
+footer.footer {
+  background-color: #1e1e1e;
+  color: #fff;
+  padding: 4rem 0 2rem;
+  font-size: 1.4rem;
+}
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4rem;
+}
+.footer-links {
+  flex: 1 1 220px;
+  max-width: 300px;
+}
+.footer-links h4 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: var(--primary-color);
+}
+.footer-links h4::after {
+  content: '';
+  width: 40px;
+  height: 2px;
+  background-color: var(--primary-color);
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+}
+.footer-links ul {
+  list-style: none;
+}
+.footer-links ul li a {
+  text-decoration: none;
+  color: #bbb;
+  display: block;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+.footer-links ul li a:hover {
+  color: #fff;
+  padding-left: 6px;
+}
+.social-link a {
+  display: inline-block;
+  height: 40px;
+  width: 40px;
+  background-color: rgba(255,255,255,0.1);
+  text-align: center;
+  line-height: 40px;
+  border-radius: 50%;
+  color: #fff;
+  margin: 0 8px 8px 0;
+  transition: all 0.3s ease;
+}
+.social-link a:hover {
+  background-color: var(--primary-color);
+  transform: scale(1.1);
+}
+
+/* ===================== DROPDOWN ===================== */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+.dropbtn {
+  background: none;
+  border: none;
+  color: var(--primary-color);
+  font-size: 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.dropbtn i { font-size: 2rem; }
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  background-color: #fff;
+  min-width: 160px;
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  overflow: hidden;
+  z-index: 10;
+}
+.dropdown-content a {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  padding: 12px 16px;
+  color: var(--dark-color);
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ===================== MODAL ===================== */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.75);
+  backdrop-filter: blur(4px);
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+}
+.modal-content {
+  background-color: #262626;
+  color: #fff;
+  width: 90%;
+  max-width: 360px;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+  animation: slideUp 0.3s ease-out;
+}
+.modal-content h3 {
+  font-size: 1.7rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+}
+.modal-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.btn-confirm, .btn-cancel {
+  width: 100%;
+  padding: 1.2rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-confirm { background-color: #efefef; color: #000; }
+.btn-confirm:hover { background-color: #e2e2e2; transform: scale(1.01); }
+.btn-cancel { background-color: #3a3a3a; color: #fff; }
+.btn-cancel:hover { background-color: #4a4a4a; transform: scale(1.01); }
+
+/* ===================== APP MOBILE ===================== */
+.app-header, .app-bottom-nav { display: none; }
+@media (max-width: 768px) {
+  .desktop-header, .desktop-footer { display: none !important; }
+
+  .app-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--primary-color);
+    color: #000;
+    padding: 1rem 1.2rem;
+    font-size: 2rem;
+    font-weight: bold;
+    position: relative;
+    z-index: 1000;
+  }
+
+  .app-bottom-nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #fff;
+    border-top: 1px solid #ddd;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    padding: 0.6rem 0;
+  }
+  .app-bottom-nav a {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    color: var(--dark-color);
+    font-size: 1.3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3rem;
+  }
+  .app-bottom-nav a i {
+    font-size: 2.4rem;
+    color: var(--primary-color);
+  }
+  .app-bottom-nav a:hover i {
+    color: var(--hover-color);
+    transform: scale(1.1);
+    transition: all 0.2s ease;
+  }
+
+  /* Hide "add-recipe" button in mobile */
+  .add-recipe { display: none; }
+
+  body { padding-bottom: 60px; }
+}
+
+/* ===================== RESPONSIVE GENERAL ===================== */
+@media (max-width: 768px) {
+  .hero { 
+    flex-direction: column; 
+    text-align: center; 
+    gap: 1.5rem; 
+  }
+  .customer-support, .container-logo, .container-user-links { 
+    justify-content: center; 
+    width: 100%; 
+  }
+  .footer-row { 
+    flex-direction: column; 
+    align-items: center; 
+    text-align: center; 
+  }
+  .footer-links { 
+    max-width: 100%; 
+  }
+  .post-buttons { 
+    flex-direction: column; 
+    align-items: flex-start; 
+  }
+}
+@media (max-width: 480px) {
+  .modal-content { width: 90%; padding: 2rem 1.5rem; }
+  .btn-confirm, .btn-cancel { font-size: 1.4rem; padding: 1rem; }
+}
+/* --- FOOTER APP SOLO ÍCONOS --- */
+@media (max-width: 768px) {
+  .app-bottom-nav a span {
+    display: none; /* Oculta el texto debajo del ícono */
+  }
+
+  .app-bottom-nav a {
+    flex: 1;
+    text-align: center;
+    padding: 0.8rem 0;
+  }
+
+  .app-bottom-nav a i {
+    font-size: 2.4rem; /* un poco más grande para compensar la falta de texto */
+    color: var(--primary-color);
+  }
+
+  .app-bottom-nav a:hover i {
+    color: #a6734d;
+    transform: scale(1.1);
+    transition: all 0.2s ease;
+  }
+}
+.receta-form {
+  display: flex;
+  flex-direction: column; /* Secciones en vertical */
+  gap: 1.5rem;            /* Espacio entre cada sección */
+  background-color: var(--light-color);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;            /* Ocupa todo el ancho disponible */
+  max-width: 1100px;      /* Limita un poco para que no se vea gigante en pantallas muy grandes */
+  margin: 2rem auto;      /* Centrar en la página */
+}
+
+.receta-form label {
+  font-weight: 600;
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.receta-form input[type="text"],
+.receta-form input[type="file"],
+.receta-form textarea {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1.4rem;
+  resize: vertical;
+}
+
+.receta-form button.btn-submit {
+  background-color: var(--primary-color);
+  color: var(--light-color);
+  font-weight: 600;
+  font-size: 1.6rem;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  align-self: flex-start; /* Botón al inicio de la columna */
+}
+
+.receta-form button.btn-submit:hover {
+  background-color: var(--hover-color);
+}
+
+/* Ajuste de altura de textarea */
+.receta-form textarea {
+  min-height: 6rem;
+}
+
+/* Ajustes móviles */
+@media (max-width: 768px) {
+  .receta-form {
+    padding: 1rem;
+    gap: 1rem;
+  }
+}
+.receta-form select {
+  width: 100%;
+  padding: 1rem 1.2rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1.4rem;
+  background-color: var(--light-color);
+  cursor: pointer;
+}
